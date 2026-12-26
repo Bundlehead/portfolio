@@ -1,347 +1,302 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.min.css">
-  <style>html { scroll-behavior: smooth; }</style>
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
-<script>
-  $(document).ready(function () {
-    $('.popup-video').magnificPopup({
-      type: 'iframe',
-      iframe: {
-        patterns: {
-          youtube: {
-            index: 'youtube.com/', // could also be youtu.be
-            id: function (url) {
-              var match = url.match(/[\\?\\&]v=([^\\?\\&]+)/);
-              return match && match[1] ? match[1] : null;
-            },
-            src: 'https://www.youtube.com/embed/%id%?autoplay=1&rel=0&showinfo=0'
-          }
-        }
-      }
-    });
-  });
-</script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111112">
+  <meta name="description" content="Bundlehead is the motion design and videography portfolio of Akhilesh K., creating visuals for heavy music.">
+  <title>Bundlehead — Motion & Visuals</title>
+  <link rel="icon" type="image/svg+xml" href="bundlehead_white.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
- <nav class="navbar">
-  <div class="navbar-container">
-    <a href="#home" class="logo">
-      <img src="avatar.png" alt="Logo" />
-    </a>
-    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#works">Works</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
-  <main class="portfolio">
-    <header class="header"></header>
-
-    <!-- ABOUT SECTION -->
-    <section id="about" class="section">
-  <h2 class="section-title">About Me</h2>
-  <div style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 5px;">
-    <img src="Bundlehead_frame.png" alt="Bundlehead Profile" style="width: 450px; height: auto;" />
-    <p class="section-text" style="max-width: 740px; font-size:1.3em; line-height: 1.8; text-align: left; ">
-      I am Akhilesh K., known as <strong>Bundlehead</strong> — a videographer and motion designer creating visuals that match the intensity of your sound.  
-      From hard-hitting lyric videos to raw, immersive live edits, my work blends cinematic storytelling with the energy and aggression that define heavy music.  
-      Visuals that hit as hard as your music — crafted for the heavy scene.
-    </p>
-  </div>
-</section>
-
-    <!-- WORKS SECTION -->
-    <section id="works" class="section section-light">
-  <div class="section-container">
-    <h2 class="section-title">Some of my Work</h2>
-	<p class="section-text" style=" font-size:1.3em; line-height: 1.8; color: #ccc;" >
-        Here are some of the visuals I have crafted recently. Feel free to go over them and do reach out to me if you have any queries and questions. I would be delighted to give you a consultation on visuals for your band. 
-      </p>  
-    <div class="works-grid">
-
-		<div class="work-card">
-        <h3 class="work-title">From Sheep To Wolves - Hollow </h3>
-        <a href="https://www.youtube.com/watch?v=cypjY4pmamw" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/cypjY4pmamw/hqdefault.jpg" />
-        </a>
-		</div>
-
-		<div class="work-card">
-        <h3 class="work-title">Death on the Horizon –THE PURGE </h3>
-        <a href="https://www.youtube.com/watch?v=Z2WoAhDoZ7E" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/Z2WoAhDoZ7E/hqdefault.jpg" />
-        </a>
-		</div>
-		
-		
-		<div class="work-card">
-        <h3 class="work-title">LUNARETH - Part of Me</h3>
-        <a href="https://www.youtube.com/watch?v=piVTLUrU-pw" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/piVTLUrU-pw/hqdefault.jpg" />
-        </a>
-		</div>
-
-		<div class="work-card">
-        <h3 class="work-title">Drakkar - "666 'n' Rock'n' Roll</h3>
-        <a href="https://www.youtube.com/watch?v=oqWXYWcJfRE" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/oqWXYWcJfRE/hqdefault.jpg" />
-        </a>
-		</div>
-
-
-		<div class="work-card">
-        <h3 class="work-title">Aschen - The Last Glow</h3>
-        <a href="https://www.youtube.com/watch?v=-atDtHqkl6c" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/-atDtHqkl6c/hqdefault.jpg" />
-        </a>
-		</div>
-
-
-		<div class="work-card">
-        <h3 class="work-title">Liva - Samson & Dalila, Pt.1</h3>
-        <a href="https://www.youtube.com/watch?v=OYdXAiVbPjU" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/OYdXAiVbPjU/hqdefault.jpg" />
-        </a>
-		</div>
-
-		<div class="work-card">
-        <h3 class="work-title">Stalwart - Sacrifice</h3>
-        <a href="https://www.youtube.com/watch?v=mIzbuU9ZbBE" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/mIzbuU9ZbBE/hqdefault.jpg" />
-        </a>
-		</div>
-
-		<div class="work-card">
-        <h3 class="work-title">Gods of Tomorrow - Rise of an Empire</h3>
-        <a href="https://www.youtube.com/watch?v=7v2rCvR4mPU" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/7v2rCvR4mPU/hqdefault.jpg" />
-        </a>
-		</div>
-
-		<div class="work-card">
-        <h3 class="work-title">Gods of Tomorrow - Fire and Ice</h3>
-        <a href="https://www.youtube.com/watch?v=VuPgUjcAimI" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/VuPgUjcAimI/hqdefault.jpg" />
-        </a>
-		</div>
-		
-		<div class="work-card">
-        <h3 class="work-title">Shitpiece - Be Kind</h3>
-        <a href="https://www.youtube.com/watch?v=R3V-sm5q7eY" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/R3V-sm5q7eY/hqdefault.jpg" />
-        </a>
-		</div>
-
-		
-
-		<div class="work-card">
-        <h3 class="work-title">Müntrails - Heretic Eyes</h3>
-        <a href="https://www.youtube.com/watch?v=T3QqXspAvNU" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/T3QqXspAvNU/hqdefault.jpg" />
-        </a>
-		</div>
-
-		<div class="work-card">
-        <h3 class="work-title">Bastard Skull - After the Plague</h3>
-        <a href="https://www.youtube.com/watch?v=xtD3kekqsMU" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/xtD3kekqsMU/hqdefault.jpg" />
-        </a>
-		</div>
-			
-      <div class="work-card">
-        <h3 class="work-title">Misanthropia - Malediction and Laughter</h3>
-        <a href="https://www.youtube.com/watch?v=3nxFFK-sB8Q" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/3nxFFK-sB8Q/hqdefault.jpg"  />
-        </a>
-      </div>
-      <div class="work-card">
-        <h3 class="work-title">Misanthropia - Prosperity By Cocaïne</h3>
-        <a href="https://www.youtube.com/watch?v=aZFoyxKlL90" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/aZFoyxKlL90/hqdefault.jpg" alt="Misanthropia -  Prosperity By Cocaïne" />
-        </a>
-      </div>
-      <div class="work-card">
-        <h3 class="work-title">Plague of Stars - Vain</h3>
-        <a href="https://www.youtube.com/watch?v=XmOV1prY2_Y" class="popup-video">
-          <img class="yt" src="https://img.youtube.com/vi/XmOV1prY2_Y/hqdefault.jpg" alt="Plague of Stars - Vain" />
-        </a>
-      </div>
-      <div class="work-card">
-        <h3 class="work-title">Lamashtu - Res Dig</h3>
-        <a href="https://www.youtube.com/watch?v=KSmRQ12eIho" class="popup-video">
-		  <img class="yt" src="https://img.youtube.com/vi/KSmRQ12eIho/hqdefault.jpg" alt="Plague of Stars - Vain" />
-		  </a>
-      </div>
-	  <div class="work-card">
-        <h3 class="work-title">Flush - We are not yet alright</h3>
-        <a href="https://www.youtube.com/watch?v=T4I9XjZPsE0" class="popup-video">
-		  <img class="yt" src="https://img.youtube.com/vi/T4I9XjZPsE0/hqdefault.jpg" alt="Plague of Stars - Vain" />
-		  </a>
-      </div>
-	  <div class="work-card">
-        <h3 class="work-title">Weapons of Pride - Awaken</h3>
-        <a href="https://www.youtube.com/watch?v=a5rWCp7cNyI" class="popup-video">
-		  <img class="yt" src="https://img.youtube.com/vi/a5rWCp7cNyI/hqdefault.jpg" alt="Plague of Stars - Vain" />
-		  </a>
-      </div>
-	  <div class="work-card">
-        <h3 class="work-title">Final Seige - Primordial Combat</h3>
-        <a href="https://www.youtube.com/watch?v=60yhQwNT5V8" class="popup-video">
-		  <img class="yt" src="https://img.youtube.com/vi/60yhQwNT5V8/hqdefault.jpg" alt="Plague of Stars - Vain" />
-		  </a>
-      </div>
-	  <div class="work-card">
-        <h3 class="work-title">Venus Bleue - Latente Liquification</h3>
-        <a href="https://www.youtube.com/watch?v=-FhiddoUsKg" class="popup-video">
-		  <img class="yt" src="https://img.youtube.com/vi/-FhiddoUsKg/hqdefault.jpg" alt="Plague of Stars - Vain" />
-		  </a>
-      </div>
-
-	  <div class="work-card">
-        <h3 class="work-title">Stoneman - Sex</h3>
-        <a href="https://www.youtube.com/watch?v=FNkmnMWWOYw" class="popup-video">
-		  <img class="yt" src="https://img.youtube.com/vi/FNkmnMWWOYw/hqdefault.jpg" alt="Plague of Stars - Vain" />
-		  </a>
-      </div>
-
-	  <div class="work-card">
-        <h3 class="work-title">Redikin - You</h3>
-        <a href="https://www.youtube.com/watch?v=2KPzfvZBy28" class="popup-video">
-		  <img class="yt" src="https://img.youtube.com/vi/2KPzfvZBy28/hqdefault.jpg" alt="Plague of Stars - Vain" />
-		  </a>
-      </div>
-		
-	  <div class="work-card">
-        <h3 class="work-title">Cypher - A Marker's Clone</h3>
-        <a href="https://www.youtube.com/watch?v=54rePwQ0JQs" class="popup-video">
-		  <img class="yt" src="https://img.youtube.com/vi/54rePwQ0JQs/hqdefault.jpg" alt="Plague of Stars - Vain" />
-		  </a>
-      </div>
-	  <div class="work-card">
-        <h3 class="work-title">Past Glories - The Fear I Inherited</h3>
-        <a href="https://www.youtube.com/watch?v=KRNyBxCSbLY" class="popup-video">
-		  <img class="yt" src="https://img.youtube.com/vi/KRNyBxCSbLY/hqdefault.jpg" alt="Plague of Stars - Vain" />
-		  </a>
-      </div>
-	  
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell nav-inner">
+      <a class="brand" href="#home" aria-label="Bundlehead home"><img class="brand-avatar" src="bundlehead_white.svg" alt="" width="46" height="46"><span>BUNDLEHEAD<span class="brand-sub">VISUALS</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#works">Works</a><a href="#faq">FAQ</a><a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
-  </div>
-	</section>
-    <!-- FAQ SECTION -->
-    <section id="faq" class="section">
-      <h2 class="section-title">FAQ & RATE CARD</h2>
-      
-	  <h3>Q: What type of Videos do you create? </h3>
-	  <p class="section-text">
-        I specialize in lyric videos, visualizers, and music video edits.
-      </p>
-	  <h3><bold>Q: What is your turnaround time?</bold> </h3>
-	  <p class="section-text">
-        It depends on the scope of the projects. Lyrics Video with album art usually takes around 7 -10 days, depending on feedback and changes. Sometimes it might extend to 2 Weeks, then again it also depends on the scope of project 
-      </p>
-		<h3><bold>Q: What are your charges for creating content?</bold> </h3>
-	  <p class="section-text">
-        You can refer to my rate card <a class="download-link" href="BUNDLEHEAD_RATE_CARD_2026.pdf" download> here.</a>  Or you can even open on a <a class="download-link" href="BUNDLEHEAD_RATE_CARD_2026.pdf" target="_blank">new tab</a> and have a look if you like. 
-      </p>
-	   <h3><bold>Q: How do I start a project with you? </bold></h3>
-	  <p class="section-text">
-		You can reach out through my contact form or email me directly with your song, lyrics, and any visual references. Once I understand your vision, I’ll share a concept outline and timeline before starting.  
-	  </p>
-		<h3><bold> Do you provide concept ideas or follow client direction? </bold></h3>
-	  <p class="section-text">
-		Both. Some bands already have a strong visual idea, and I bring it to life. Others prefer me to handle the creative direction — I’ll always make sure it complements your sound and brand.  
-	  </p>
-		<h3><bold> Can you include our logo, album art, or footage in the video? </bold></h3>
-	  <p class="section-text">
-		Absolutely. I encourage clients to share their existing artwork, logos, or footage to keep the visual style consistent with your album identity.  
-	  </p>
-		<h3><bold> Q: Will I get updates or previews during the process? </bold></h3>
-	  <p class="section-text">
-		Yes — I share preview drafts for feedback, usually halfway through the project, to make sure we’re aligned on visuals and pacing.  
-	  </p>
+  </header>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="shell hero-inner">
+        <div class="hero-copy" id="about">
+          <div class="eyebrow"><span class="dash"></span> Independent visual artist</div>
+          <h1 id="hero-title">VISUALS THAT<br><span>HIT HARD.</span></h1>
+          <p class="intro">I’m Akhilesh K., aka <strong>Bundlehead</strong>. I create cinematic motion graphics, lyric videos and visualizers for the heavy music scene.</p>
+          <div class="hero-actions"><a class="button primary" href="#works">Explore work <span aria-hidden="true">↘</span></a><a class="text-link" href="#contact">Discuss a project <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="portrait-stage">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <span class="stage-cross cross-top" aria-hidden="true">✳</span>
+          <img class="portrait" src="Bundlehead_frame.png" alt="Akhilesh K. in an ornate monochrome portrait" width="1024" height="1024">
+          <span class="stage-label"><span class="red-dot"></span> BUNDLEHEAD / PORTRAIT 01</span>
+        </div>
+      </div>
+      <div class="shell service-strip"><span class="strip-label">SPECIALTIES</span><span>Motion design</span><i>✳</i><span>Lyric videos</span><i>✳</i><span>Visualizers</span><i>✳</i><span>Video editing</span></div>
     </section>
-
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="section section-dark">
-  <div class="section-container contact-container">
-    <div class="contact-left">
-      <h2 class="section-title">Contact</h2>
-      <form action="https://formspree.io/f/mpwopzye" method="POST" class="contact-form" id="contact-form">
-        <input type="text" name="name" placeholder="Your Name" required />
-        <input type="text" name="band" placeholder="Band Name" required />
-        <input type="email" name="email" placeholder="Your Email" required />
-        <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
-        <button type="submit">Send</button>
+    <section class="section shell" id="works" aria-labelledby="works-title">
+      <div class="section-top"><div><div class="eyebrow"><span class="dash"></span> 01 / Portfolio</div><h2 id="works-title">SELECTED WORK</h2></div><span class="section-aside">Music visuals / Video gallery</span></div>
+      <p class="section-lead">A selection of visuals made for bands and artists. Select a project to watch.</p>
+      <div class="category-nav" aria-label="Work categories">
+        <a href="#non-ai-work"><span>01</span> NON AI</a><a href="#ai-work"><span>02</span> AI WORK</a>
+      </div>
+      <section id="non-ai-work" class="work-category" aria-labelledby="non-ai-title">
+      <div class="category-heading"><h3 id="non-ai-title">NON AI</h3><span>13 projects</span></div>
+      <div class="work-grid" id="non-ai-grid"><article class="work-card">
+      <a class="video-link" href="https://www.youtube.com/watch?v=mIzbuU9ZbBE" data-video="mIzbuU9ZbBE" aria-label="Play Stalwart - Sacrifice">
+        <img src="https://img.youtube.com/vi/mIzbuU9ZbBE/hqdefault.jpg" alt="" loading="eager" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">01</span><h3>Stalwart - Sacrifice</h3></div>
+    </article>
+<article class="work-card">
+      <a class="video-link" href="https://www.youtube.com/watch?v=OYdXAiVbPjU" data-video="OYdXAiVbPjU" aria-label="Play Liva - Samson &amp; Dalila, Pt.1">
+        <img src="https://img.youtube.com/vi/OYdXAiVbPjU/hqdefault.jpg" alt="" loading="eager" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">02</span><h3>Liva - Samson &amp; Dalila, Pt.1</h3></div>
+    </article>
+<article class="work-card">
+      <a class="video-link" href="https://www.youtube.com/watch?v=7v2rCvR4mPU" data-video="7v2rCvR4mPU" aria-label="Play Gods of Tomorrow - Rise of an Empire">
+        <img src="https://img.youtube.com/vi/7v2rCvR4mPU/hqdefault.jpg" alt="" loading="eager" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">03</span><h3>Gods of Tomorrow - Rise of an Empire</h3></div>
+    </article>
+<article class="work-card">
+      <a class="video-link" href="https://www.youtube.com/watch?v=T4I9XjZPsE0" data-video="T4I9XjZPsE0" aria-label="Play Flush - We are not yet alright">
+        <img src="https://img.youtube.com/vi/T4I9XjZPsE0/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">04</span><h3>Flush - We are not yet alright</h3></div>
+    </article>
+<article class="work-card">
+      <a class="video-link" href="https://www.youtube.com/watch?v=Vipakd9GL1A" data-video="Vipakd9GL1A" aria-label="Play Non AI project 05">
+        <img src="https://img.youtube.com/vi/Vipakd9GL1A/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a><div class="card-caption"><span class="card-index">05</span><h3>Non AI project 05</h3></div>
+    </article>
+<article class="work-card">
+      <a class="video-link" href="https://www.youtube.com/watch?v=a5rWCp7cNyI" data-video="a5rWCp7cNyI" aria-label="Play Weapons of Pride - Awaken">
+        <img src="https://img.youtube.com/vi/a5rWCp7cNyI/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">06</span><h3>Weapons of Pride - Awaken</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=FNkmnMWWOYw" data-video="FNkmnMWWOYw" aria-label="Play Stoneman - Sex">
+        <img src="https://img.youtube.com/vi/FNkmnMWWOYw/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">07</span><h3>Stoneman - Sex</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=iUhHiT7gL5g" data-video="iUhHiT7gL5g" aria-label="Play Non AI project 08">
+        <img src="https://img.youtube.com/vi/iUhHiT7gL5g/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a><div class="card-caption"><span class="card-index">08</span><h3>Non AI project 08</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=KRNyBxCSbLY" data-video="KRNyBxCSbLY" aria-label="Play Past Glories - The Fear I Inherited">
+        <img src="https://img.youtube.com/vi/KRNyBxCSbLY/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">09</span><h3>Past Glories - The Fear I Inherited</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=2KPzfvZBy28" data-video="2KPzfvZBy28" aria-label="Play Redikin - You">
+        <img src="https://img.youtube.com/vi/2KPzfvZBy28/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">10</span><h3>Redikin - You</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=54rePwQ0JQs" data-video="54rePwQ0JQs" aria-label="Play Cypher - A Marker&#x27;s Clone">
+        <img src="https://img.youtube.com/vi/54rePwQ0JQs/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">11</span><h3>Cypher - A Marker&#x27;s Clone</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=-FhiddoUsKg" data-video="-FhiddoUsKg" aria-label="Play Venus Bleue - Latente Liquification">
+        <img src="https://img.youtube.com/vi/-FhiddoUsKg/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">12</span><h3>Venus Bleue - Latente Liquification</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=zLldR0maEgk" data-video="zLldR0maEgk" aria-label="Play Non AI project 13">
+        <img src="https://img.youtube.com/vi/zLldR0maEgk/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a><div class="card-caption"><span class="card-index">13</span><h3>Non AI project 13</h3></div>
+    </article></div>
+      <div class="gallery-actions"><button class="button secondary" type="button" data-gallery-toggle aria-expanded="false" aria-controls="non-ai-grid">View all projects <span aria-hidden="true">↓</span></button></div>
+      </section>
+<section id="ai-work" class="work-category ai-category" aria-labelledby="ai-title">
+      <div class="category-heading"><h3 id="ai-title">AI &amp; HYBRID</h3><span>18 projects</span></div>
+      <div class="work-grid" id="ai-grid"><article class="work-card">
+      <a class="video-link" href="https://www.youtube.com/watch?v=cypjY4pmamw" data-video="cypjY4pmamw" aria-label="Play From Sheep To Wolves - Hollow">
+        <img src="https://img.youtube.com/vi/cypjY4pmamw/hqdefault.jpg" alt="" loading="eager" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">01</span><h3>From Sheep To Wolves - Hollow</h3></div>
+    </article>
+<article class="work-card">
+      <a class="video-link" href="https://www.youtube.com/watch?v=Z2WoAhDoZ7E" data-video="Z2WoAhDoZ7E" aria-label="Play Death on the Horizon –THE PURGE">
+        <img src="https://img.youtube.com/vi/Z2WoAhDoZ7E/hqdefault.jpg" alt="" loading="eager" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">02</span><h3>Death on the Horizon –THE PURGE</h3></div>
+    </article>
+<article class="work-card">
+      <a class="video-link" href="https://www.youtube.com/watch?v=piVTLUrU-pw" data-video="piVTLUrU-pw" aria-label="Play LUNARETH - Part of Me">
+        <img src="https://img.youtube.com/vi/piVTLUrU-pw/hqdefault.jpg" alt="" loading="eager" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">03</span><h3>LUNARETH - Part of Me</h3></div>
+    </article>
+<article class="work-card">
+      <a class="video-link" href="https://www.youtube.com/watch?v=oqWXYWcJfRE" data-video="oqWXYWcJfRE" aria-label="Play Drakkar - &quot;666 &#x27;n&#x27; Rock&#x27;n&#x27; Roll">
+        <img src="https://img.youtube.com/vi/oqWXYWcJfRE/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">04</span><h3>Drakkar - &quot;666 &#x27;n&#x27; Rock&#x27;n&#x27; Roll</h3></div>
+    </article>
+<article class="work-card">
+      <a class="video-link" href="https://www.youtube.com/watch?v=-atDtHqkl6c" data-video="-atDtHqkl6c" aria-label="Play Aschen - The Last Glow">
+        <img src="https://img.youtube.com/vi/-atDtHqkl6c/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">05</span><h3>Aschen - The Last Glow</h3></div>
+    </article>
+<article class="work-card">
+      <a class="video-link" href="https://www.youtube.com/watch?v=VuPgUjcAimI" data-video="VuPgUjcAimI" aria-label="Play Gods of Tomorrow - Fire and Ice">
+        <img src="https://img.youtube.com/vi/VuPgUjcAimI/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">06</span><h3>Gods of Tomorrow - Fire and Ice</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=R3V-sm5q7eY" data-video="R3V-sm5q7eY" aria-label="Play Shitpiece - Be Kind">
+        <img src="https://img.youtube.com/vi/R3V-sm5q7eY/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">07</span><h3>Shitpiece - Be Kind</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=T3QqXspAvNU" data-video="T3QqXspAvNU" aria-label="Play Müntrails - Heretic Eyes">
+        <img src="https://img.youtube.com/vi/T3QqXspAvNU/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">08</span><h3>Müntrails - Heretic Eyes</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=xtD3kekqsMU" data-video="xtD3kekqsMU" aria-label="Play Bastard Skull - After the Plague">
+        <img src="https://img.youtube.com/vi/xtD3kekqsMU/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">09</span><h3>Bastard Skull - After the Plague</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=3nxFFK-sB8Q" data-video="3nxFFK-sB8Q" aria-label="Play Misanthropia - Malediction and Laughter">
+        <img src="https://img.youtube.com/vi/3nxFFK-sB8Q/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">10</span><h3>Misanthropia - Malediction and Laughter</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=aZFoyxKlL90" data-video="aZFoyxKlL90" aria-label="Play Misanthropia - Prosperity By Cocaïne">
+        <img src="https://img.youtube.com/vi/aZFoyxKlL90/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">11</span><h3>Misanthropia - Prosperity By Cocaïne</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=XmOV1prY2_Y" data-video="XmOV1prY2_Y" aria-label="Play Plague of Stars - Vain">
+        <img src="https://img.youtube.com/vi/XmOV1prY2_Y/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">12</span><h3>Plague of Stars - Vain</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=KSmRQ12eIho" data-video="KSmRQ12eIho" aria-label="Play Lamashtu - Res Dig">
+        <img src="https://img.youtube.com/vi/KSmRQ12eIho/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">13</span><h3>Lamashtu - Res Dig</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=60yhQwNT5V8" data-video="60yhQwNT5V8" aria-label="Play Final Seige - Primordial Combat">
+        <img src="https://img.youtube.com/vi/60yhQwNT5V8/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a>
+      <div class="card-caption"><span class="card-index">14</span><h3>Final Seige - Primordial Combat</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=BtxR2Hhn3Ps" data-video="BtxR2Hhn3Ps" aria-label="Play AI &amp; Hybrid project 15">
+        <img src="https://img.youtube.com/vi/BtxR2Hhn3Ps/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a><div class="card-caption"><span class="card-index">15</span><h3>AI &amp; Hybrid project 15</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=BhWAsUNeOSI" data-video="BhWAsUNeOSI" aria-label="Play AI &amp; Hybrid project 16">
+        <img src="https://img.youtube.com/vi/BhWAsUNeOSI/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a><div class="card-caption"><span class="card-index">16</span><h3>AI &amp; Hybrid project 16</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=5svlc7cFfJo" data-video="5svlc7cFfJo" aria-label="Play AI &amp; Hybrid project 17">
+        <img src="https://img.youtube.com/vi/5svlc7cFfJo/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a><div class="card-caption"><span class="card-index">17</span><h3>AI &amp; Hybrid project 17</h3></div>
+    </article>
+<article class="work-card extra">
+      <a class="video-link" href="https://www.youtube.com/watch?v=W3DLSfSpXRs" data-video="W3DLSfSpXRs" aria-label="Play AI &amp; Hybrid project 18">
+        <img src="https://img.youtube.com/vi/W3DLSfSpXRs/hqdefault.jpg" alt="" loading="lazy" width="480" height="270">
+        <span class="play" aria-hidden="true">▶</span>
+      </a><div class="card-caption"><span class="card-index">18</span><h3>AI &amp; Hybrid project 18</h3></div>
+    </article></div>
+      <div class="gallery-actions"><button class="button secondary" type="button" data-gallery-toggle aria-expanded="false" aria-controls="ai-grid">View all projects <span aria-hidden="true">↓</span></button></div>
+      </section>
+    </section>
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="shell faq-layout">
+        <div><div class="eyebrow"><span class="dash"></span> 02 / Information</div><h2 id="faq-title">PROJECT<br>FAQ</h2><p class="section-lead">A few details about working together.</p><a class="button secondary" href="#contact">Ask about pricing <span aria-hidden="true">↗</span></a></div>
+        <div class="faq-list">
+          <details><summary>What type of videos do you create?</summary><div class="faq-content"><p>I specialize in lyric videos, visualizers and music video edits.</p></div></details>
+          <details><summary>What is your turnaround time?</summary><div class="faq-content"><p>A lyric video using album art usually takes around 7–10 days, depending on scope and feedback. More involved projects can take up to two weeks.</p></div></details>
+          <details><summary>What are your charges?</summary><div class="faq-content"><p>Pricing depends on your project. <a href="#contact">Contact me</a> with your brief for a quote.</p></div></details>
+          <details><summary>How do I start a project?</summary><div class="faq-content"><p>Send your song, lyrics and visual references through the contact form or by email. I’ll share a concept outline and timeline before starting.</p></div></details>
+          <details><summary>Can you develop the concept?</summary><div class="faq-content"><p>Yes. I can develop the creative direction or work from your existing ideas to complement your sound and brand.</p></div></details>
+          <details><summary>Can you use our logo, artwork or footage?</summary><div class="faq-content"><p>Absolutely. Share your existing artwork, logos or footage to keep the visuals consistent with your album identity.</p></div></details>
+          <details><summary>Will I receive previews?</summary><div class="faq-content"><p>Yes. I share preview drafts for feedback, usually halfway through the project, to check the visuals and pacing.</p></div></details>
+          <details><summary>I don’t like AI slop! I don’t want AI in my lyric video or visualizer.</summary><div class="faq-content"><p>That’s perfectly fine! I understand that not everyone wants AI in their visuals. I also offer lyric videos and visualizers using the traditional, non-AI methods I’ve used when working with bands.</p></div></details>
+        </div>
+      </div>
+    </section>
+    <section class="section shell contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy"><div class="eyebrow"><span class="dash"></span> 03 / Contact</div><h2 id="contact-title">LET’S MAKE<br>IT LOUD.</h2><p class="section-lead">Have a song and a visual idea? Tell me about your project.</p><a class="email-link" href="mailto:bundlehead.art@gmail.com">bundlehead.art@gmail.com ↗</a></div>
+      <form id="contact-form" action="https://formspree.io/f/mpwopzye" method="POST">
+        <div class="form-row"><label>Your name<input name="name" autocomplete="name" required placeholder="Your name"></label><label>Band name<input name="band" required placeholder="Band or artist"></label></div>
+        <label>Email address<input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Project details<textarea name="message" rows="5" required placeholder="Tell me about your song, timeline and visual direction…"></textarea></label>
+        <button class="button primary" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
+        <p id="form-status" role="status" aria-live="polite"></p>
       </form>
-    </div>
-    <p class="contact-right" style="padding : 50px;">
-	<br>
-	<script>
-  const form = document.getElementById("contact-form");
-
-  async function handleSubmit(event) {
-    event.preventDefault();
-    const data = new FormData(form);
-    const response = await fetch(form.action, {
-      method: form.method,
-      body: data,
-      headers: { 'Accept': 'application/json' }
-    });
-    if (response.ok) {
-      alert("✅ Message sent successfully!");
-      form.reset();
-    } else {
-      alert("❌ Oops! Something went wrong. Please try again.");
-    }
-  }
-
-  form.addEventListener("submit", handleSubmit);
-</script>
-	
-	<br>
-        Want to create something epic for your band? Whether it's a lyric video, visualizer, or a full motion graphics project, I’d love to hear your ideas.Let’s bring your music to life visually. Drop me a message and I’ll get back to you soon. Follow me on social media or you could email me at <bold>bundlehead.art@gmail.com</bold>
-      </p>
-    
-  </div>
-</section>
-
-
-    <footer class="footer">© 2026 Bundlehead Visuals. All rights reserved.</footer>
+    </section>
   </main>
-
-  <!-- Modal for YouTube popup -->
-  <div id="video-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:black; justify-content:center; align-items:center; z-index:9999;">
-    <iframe id="video-frame" width="80%" height="80%" frameborder="0" allowfullscreen></iframe>
-  </div>
-
-  <script>
-    $('.faq-question').click(function() {
-      $(this).next('.faq-answer').slideToggle();
-      $('.faq-answer').not($(this).next()).slideUp();
-    });
-
-    $('.work-thumbnail').click(function() {
-      const videoId = $(this).data('video-id');
-      $('#video-frame').attr('src', 'https://www.youtube.com/embed/' + videoId + '?autoplay=1');
-      $('#video-modal').fadeIn();
-    });
-
-    $('#video-modal').click(function() {
-      $(this).fadeOut();
-      $('#video-frame').attr('src', '');
-    });
-  </script>
+  <footer class="site-footer"><div class="shell footer-inner"><a class="footer-brand" href="#home">BUNDLEHEAD</a><span>© 2026 Bundlehead Visuals</span><a href="#home">Back to top ↑</a></div></footer>
+  <dialog id="video-dialog" aria-label="Project video">
+    <div class="dialog-bar"><span id="video-title">Project video</span><button id="close-video" type="button" aria-label="Close video">✕</button></div>
+    <div class="player" id="player"></div>
+  </dialog>
 </body>
 </html>
